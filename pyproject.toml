@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-cloud"
+version = "0.1.0"
+description = "MCP Cloud: connect business tools behind one managed MCP endpoint with permissions, dispatch and audit."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+py-modules = ["mcp_cloud"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
